@@ -2,6 +2,7 @@ import { index } from "../controllers/tickets/index.js"
 import { store } from "../controllers/tickets/store.js"
 import { update } from "../controllers/tickets/update.js"
 import { close } from "../controllers/tickets/close.js"
+import { remove } from "../controllers/tickets/remove.js"
 
 export const tickets = [
   {
@@ -26,5 +27,11 @@ export const tickets = [
     method: "PATCH",
     path: "/tickets/:id/close",
     controller: close,
+  },
+
+  {
+    method: "DELETE",
+    path: "/tickets/:id",
+    controller: remove,
   },
 ]
