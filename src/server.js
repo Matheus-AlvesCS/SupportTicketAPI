@@ -1,8 +1,10 @@
 import http from "node:http"
 
 import { routeHandler } from "./middlewares/routeHandler.js"
+import { bodyHandler } from "./middlewares/bodyHandler.js"
 
-const listener = (req, res) => {
+const listener = async (req, res) => {
+  await bodyHandler(req, res)
   routeHandler(req, res)
 }
 

@@ -6,4 +6,12 @@ export const tickets = [
       return res.end("Rota GET")
     },
   },
+
+  {
+    method: "POST",
+    path: "/tickets",
+    controller: ({ req, res }) => {
+      return res.end(JSON.stringify(req.body))
+    },
+  },
 ]
