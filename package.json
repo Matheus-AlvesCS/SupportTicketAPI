@@ -1,0 +1,12 @@
+{
+  "name": "supportticketapi",
+  "version": "1.0.0",
+  "description": "API desenvolvida para gerenciamento de tickets de suporte.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Matheus Alves",
+  "license": "ISC",
+  "type": "module"
+}
