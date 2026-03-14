@@ -15,7 +15,7 @@ export function routeHandler(req, res) {
 
     const { query, ...params } = routeParams.groups
 
-    req.params = params ? params : {}
+    req.params = params ? params : null
     req.query = query ? extractQueryParams(query) : {}
 
     return route.controller({ req, res, database })
