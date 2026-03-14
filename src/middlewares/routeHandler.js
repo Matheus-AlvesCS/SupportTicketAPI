@@ -6,10 +6,16 @@ const database = new Database()
 
 export function routeHandler(req, res) {
   const route = routes.find(
-    (route) => route.method === req.method && route.path === req.url,
+    (route) => route.method === req.method && route.path.test(req.url),
   )
 
   if (route) {
+    const routeParams = req.url.match(route.path)
+
+    const { query, ...params } = routeParams.groups
+
+    req.params = params ? params : {}
+
     return route.controller({ req, res, database })
   }
 
