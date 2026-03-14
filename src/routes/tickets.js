@@ -2,6 +2,8 @@ export const tickets = [
   {
     method: "GET",
     path: "/tickets",
-    controller: () => {},
+    controller: ({ req, res }) => {
+      return res.end("Rota GET")
+    },
   },
 ]
